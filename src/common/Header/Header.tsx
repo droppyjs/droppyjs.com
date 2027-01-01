@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { Box, Button, Flex, Icon, Separator, Stack } from "@chakra-ui/react";
 import { useTheme } from "next-themes";
-import { FaMoon, FaSun, FaTwitter } from "react-icons/fa";
-import { SiGithub } from "react-icons/si";
+import { FaMoon, FaSun } from "react-icons/fa";
+import { SiGithub, SiX } from "react-icons/si";
 
 import { HeaderProps } from "./Header.types";
 
@@ -30,13 +30,21 @@ const Header = ({}: HeaderProps) => {
           <Stack direction="row" gap={{ base: 2, md: 7 }}>
             <Stack direction="row" gap={1}>
               <Button asChild variant="subtle" px={{ base: 3, md: 4 }}>
-                <a href="https://twitter.com/droppyjs" aria-label="Twitter">
-                  <Icon as={FaTwitter} boxSize="1em" color="#1DA1F2" />
+                <a href="https://x.com/droppyjs" aria-label="X">
+                  <Icon
+                    as={SiX}
+                    boxSize="1em"
+                    color={{ _light: "#000000", _dark: "white" }}
+                  />
                 </a>
               </Button>
               <Button asChild variant="subtle" px={{ base: 3, md: 4 }}>
                 <a href="https://github.com/droppyjs/droppy" aria-label="GitHub">
-                  <Icon as={SiGithub} boxSize="1em" color="#000000" />
+                  <Icon
+                    as={SiGithub}
+                    boxSize="1em"
+                    color={{ _light: "#000000", _dark: "white" }}
+                  />
                 </a>
               </Button>
             </Stack>
